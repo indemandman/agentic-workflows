@@ -1,0 +1,44 @@
+# Secrets and credentials... NEVER commit these
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+credentials.json
+.claude.json
+**/config.local.*
+
+# API keys and tokens
+*token*
+*secret*
+*apikey*
+*.credentials
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temp
+*.log
+tmp/
+temp/
+*.tmp
+
+# Build / dependency artifacts (in case you add code later)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local outputs you may not want public
+deals/*.local.md
+briefs/*.local.md
+outputs/*.local.md
